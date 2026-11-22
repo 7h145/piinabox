@@ -375,6 +375,7 @@ fi
 PMARGV=(
   '--name' "${C[name]}-${SRANDOM}"
   '--interactive' '--tty' '--rm'
+  '--log-driver=none'
   '--network=host'
   ${PMARGS_PIENV:+"${PMARGS_PIENV[@]}"}
   ${PMARGS_VOLUMES:+"${PMARGS_VOLUMES[@]}"}
