@@ -128,8 +128,8 @@ safest but breaks such use cases; the default is to mount read/write.
 
 `piinabox.sh` will auto detect your session storage directory and mount
 it read/write into the container by default.  It will prefer a project
-local session directory in its `WORKDIR` (i.e. a `$PWD` mount).  You can
-always override the auto detection by setting
+local `.pi/sessions` directory in the current working directory.  You
+can always override the auto detection by setting
 [`PI_CODING_AGENT_SESSION_DIR`](https://pi.dev/docs/latest/settings#sessions)
 explicitly.
 
